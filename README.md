@@ -8,6 +8,9 @@ This repository contains a KiCad project for a small PCB that hosts a 4-way "D-P
 - A PCF8574 I/O expander is used to provide the button inputs over an I2C interface, allowing the D-Pad to be connected to a microcontroller or SBC using only two signal lines (SDA/SCL) plus power and ground.
 - The project includes the KiCad schematic and PCB, as well as a footprint, schematic symbol, and a 3D model for the D-Pad.
 
+<img width="931" height="418" alt="image" src="https://github.com/user-attachments/assets/1ca16882-4d7a-47e3-afa0-b75ff3f4334b" />
+
+
 ## Files Included
 
 - KiCad project files (.kicad_pro), schematic (.sch), PCB layout (.kicad_pcb), symbol (.kicad_sym).
