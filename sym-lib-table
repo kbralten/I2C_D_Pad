@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 0)
+  (lib (name "I2C_D_Pad-altium-import")(type "KiCad")(uri "${KIPRJMOD}/I2C_D_Pad-altium-import.kicad_sym")(options "")(descr ""))
+)
